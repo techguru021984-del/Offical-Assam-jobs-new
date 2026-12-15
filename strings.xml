@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">Official Assam Jobs</string>
+    <string name="app_tagline">Assam &amp; Central Govt Job Portal</string>
+    <string name="search_placeholder">Search jobs, exams, posts…</string>
+    <string name="refresh_feed">Refresh feed</string>
+    <string name="no_jobs_found">No job posts found</string>
+    <string name="try_another_category">Try searching another term or category.</string>
+    <string name="retry">Retry</string>
+    <string name="saved_jobs">Saved Jobs</string>
+    <string name="categories">Categories</string>
+    <string name="menu">Menu</string>
+    <string name="share_whatsapp">Share on WhatsApp</string>
+    <string name="bookmark">Save Job</string>
+    <string name="bookmarked">Saved</string>
+</resources>

@@ -1,0 +1,6 @@
+{
+  "name": "Official Assam Jobs",
+  "description": "Real-time Assam and Central government jobs portal, exam notifications, and recruitment updates.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
